@@ -24,7 +24,6 @@ setup -k -r ~/jhome/pipe_tasks/
 
 upgrade packages: 
 ```
-pip install --index-url https://test.pypi.org/simple/ --user holoviews==1.13.0b2
 pip install --user --upgrade panel==0.9.1 holoviews bokeh==2.0.0
 pip install --user geopandas  
 pip install --user kartothek  
