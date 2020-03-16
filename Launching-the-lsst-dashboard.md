@@ -32,7 +32,7 @@ pip install --user kartothek
 Clone the lsst-dashboard, the install it  
 `pip install --user -e .`  
   
-Launch the dashboard 
+Launch the dashboard   
 `lsst_data_explorer`  
   
 The directions on the screen give an ssh command can be copied to run locally. Something similar to this:  
